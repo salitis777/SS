@@ -2,6 +2,20 @@
 
 Этот репозиторий является форком проекта.
 
+## Команды запуска activated.sh
+
+**Запуск обычного режима (без аргументов):**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
+```
+
+**Запуск режима восстановления (`-r`):**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash -s -- -r
+```
+
 ## Назначение
 
 Репозиторий предназначен для изучения структуры пакета Synology Surveillance Station, проверки совместимости версий и архитектур, а также для безопасной диагностики NAS с DSM.
