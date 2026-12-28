@@ -26,7 +26,12 @@
 - [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
 - [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
 
-Это ссылки для просмотра и изучения исходного текста. Содержимое сценариев не переводилось и не изменялось.
+Для получения текста основного сценария без его выполнения:
+```bash
+curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh
+```
+
+Это ссылки и команда для просмотра исходного текста. Содержимое сценариев не переводилось и не изменялось.
 
 ## Безопасность и лицензирование
 
