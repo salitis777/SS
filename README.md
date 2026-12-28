@@ -21,28 +21,20 @@ curl -fsSL https://github.com/salitis777/SS/raw/main/activated.sh | bash -s -- -
 ## Загрузка и проверка архива
 
 1. **Скачайте ZIP-архив проекта**:
-   ```bash
-   curl -fL -o SS-main.zip https://github.com/salitis777/SS/archive/refs/heads/main.zip
-   ```
-2. **Распакуйте архив**:
-   ```bash
-   unzip SS-main.zip
-   ```
-3. **Перейдите в каталог проекта**:
-   ```bash
-   cd SS-main
-   ```
-4. **Применить разрешения на запуск**:
-   ```bash
-   chmod +x activated.sh
-   ```
-5. **Выполнить**:
-   ```bash
-   ./activated.sh 
-   ```
-   
 
-Не добавляйте права на исполнение и не запускайте сценарий автоматически: он может изменять системные компоненты Synology и затрагивать механизмы лицензирования. Параметр `-r` упоминается в исходном проекте, но его действие следует проверять по коду и официальной документации Synology.
+   `curl -fL -o SS-main.zip https://github.com/salitis777/SS/archive/refs/heads/main.zip`
+2. **Распакуйте архив**:
+
+   `unzip SS-main.zip`
+3. **Перейдите в каталог проекта**:
+
+   `cd SS-main`
+4. **Примените разрешения на запуск**:
+
+   `chmod +x activated.sh`
+5. **Выполните сценарий**:
+
+   `./activated.sh`
 
 ## Назначение
 
