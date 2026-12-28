@@ -71,3 +71,10 @@ curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh
 Исходный проект: [ohyeah521/Surveillance-Station](https://github.com/ohyeah521/Surveillance-Station).
 
 Права на Synology Surveillance Station, товарные знаки и соответствующие компоненты принадлежат их правообладателям. Условия использования определяются лицензиями и правилами Synology и других правообладателей.
+
+### Исходный текст сценария и параметр восстановления
+
+- [Открыть activated.sh в GitHub](https://github.com/salitis777/SS/blob/main/activated.sh)
+- [Получить исходный файл activated.sh](https://raw.githubusercontent.com/salitis777/SS/main/activated.sh)
+
+Перед использованием параметра `-r` изучите его реализацию непосредственно в исходном файле. Ссылка предназначена для просмотра и получения текста сценария, а не для автоматического запуска.
