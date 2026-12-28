@@ -22,19 +22,29 @@ curl -fsSL https://github.com/salitis777/SS/raw/main/activated.sh | bash -s -- -
 
 1. **Скачайте ZIP-архив проекта**:
 
-   `curl -fL -o SS-main.zip https://github.com/salitis777/SS/archive/refs/heads/main.zip`
+   ```bash
+curl -fL -o SS-main.zip https://github.com/salitis777/SS/archive/refs/heads/main.zip
+```
 2. **Распакуйте архив**:
 
-   `unzip SS-main.zip`
+   ```bash
+unzip SS-main.zip
+```
 3. **Перейдите в каталог проекта**:
 
-   `cd SS-main`
+   ```bash
+cd SS-main
+```
 4. **Примените разрешения на запуск**:
 
-   `chmod +x activated.sh`
+   ```bash
+chmod +x activated.sh
+```
 5. **Выполните сценарий**:
 
-   `./activated.sh`
+   ```bash
+./activated.sh
+```
 
 ## Назначение
 
