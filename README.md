@@ -17,7 +17,7 @@ curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | b
 **Команда восстановления исходных значений (параметр -r):**
 
 ```bash
-curl -fsSL https://github.com/salitis777/SS/raw/main/activated.sh | bash -s -- -r
+curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash -s -- -r
 ```
 
 Перед использованием параметра `-r` изучите его реализацию непосредственно в исходном файле. Ссылка предназначена для просмотра и получения текста сценария, а не для автоматического запуска.
