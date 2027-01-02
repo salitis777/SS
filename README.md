@@ -9,7 +9,7 @@
 - [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
 - [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
 
-Для выполнения основного сценария выполните:
+**Для выполнения основоного сценария выполните:**
 ```bash
 curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
 ```
