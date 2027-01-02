@@ -71,9 +71,9 @@ chmod +x activated.sh
 - [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
 - [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
 
-Для получения текста основного сценария без его выполнения:
+Для выполнения основного сценария без его выполнения:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh
+curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
 ```
 
 Это ссылки и команда для просмотра исходного текста. Содержимое сценариев не переводилось и не изменялось.
