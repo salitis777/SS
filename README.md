@@ -5,6 +5,15 @@
 - [Открыть activated.sh в GitHub](https://github.com/salitis777/SS/blob/main/activated.sh)
 - [Получить исходный файл activated.sh](https://raw.githubusercontent.com/salitis777/SS/main/activated.sh)
 
+Ссылки ведут на файлы в этом репозитории, в ветке `main`:
+- [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
+- [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
+
+Для выполнения основного сценария выполните:
+```bash
+curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
+```
+
 **Команда восстановления исходных значений (параметр -r):**
 
 ```bash
@@ -64,17 +73,6 @@ chmod +x activated.sh
 В репозитории присутствуют архивные материалы для различных выпусков Surveillance Station и аппаратных платформ Synology. Состав доступных файлов зависит от версии, архитектуры и варианта пакета.
 
 Для проверки конкретной конфигурации сверяйте сведения с официальным архивом Synology. Не переносите бинарные файлы между разными версиями или моделями NAS без независимой проверки.
-
-## Файлы этого репозитория
-
-Ссылки ведут на файлы в этом репозитории, в ветке `main`:
-- [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
-- [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
-
-Для выполнения основного сценария выполните:
-```bash
-curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
-```
 
 
 ## Безопасность и лицензирование
