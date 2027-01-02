@@ -71,7 +71,7 @@ chmod +x activated.sh
 - [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
 - [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
 
-Для выполнения основного сценария без его выполнения:
+Для выполнения основного сценария выполните:
 ```bash
 curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
 ```
