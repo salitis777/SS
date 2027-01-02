@@ -1,15 +1,7 @@
-# Synology Surveillance Station — исследовательский архив
-
-### Исходный текст сценария и параметр восстановления
-
-- [Открыть activated.sh в GitHub](https://github.com/salitis777/SS/blob/main/activated.sh)
-- [Получить исходный файл activated.sh](https://raw.githubusercontent.com/salitis777/SS/main/activated.sh)
-
-Ссылки ведут на файлы в этом репозитории, в ветке `main`:
-- [Основной сценарий activated.sh](https://github.com/salitis777/SS/blob/main/activated.sh)
-- [Сценарий из каталога official/official.sh](https://github.com/salitis777/SS/blob/main/official/official.sh)
+# Synology Surveillance Station — исследовательский репозиторий
 
 **Для выполнения основоного сценария выполните:**
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
 ```
