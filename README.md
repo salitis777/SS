@@ -76,7 +76,6 @@ chmod +x activated.sh
 curl -fsSL https://raw.githubusercontent.com/salitis777/SS/main/activated.sh | bash
 ```
 
-Это ссылки и команда для просмотра исходного текста. Содержимое сценариев не переводилось и не изменялось.
 
 ## Безопасность и лицензирование
 
